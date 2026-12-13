@@ -1,6 +1,7 @@
 "use client";
 
 import { useState, useEffect, useRef, useCallback, type FormEvent } from "react";
+import Link from "next/link";
 import { LayoutDashboard, ShoppingBasket, Package, Wallet, Heart, BadgePercent, UserRound, Search, Bell, ChevronDown, ChevronRight, ArrowRight, ArrowUpRight, Plus, ShoppingCart, MessageCircle, ShieldCheck, Truck, TrendingUp, CalendarDays, Menu, X, LogOut, Check, RefreshCw, SlidersHorizontal, Sparkles, Coffee, Milk, SprayCan, Wheat, Wine, Cookie, CheckCircle2, CircleHelp, ArrowDownToLine, Clock3, Home, Headphones, Sun, Boxes, Copy, Send } from "lucide-react";
 import type { LucideIcon } from "lucide-react";
 import { money, shortDate, priceFor, type PortalData, type View, type Product, type CartItem, type Order } from "@/lib/types";
@@ -82,7 +83,7 @@ export default function Portal({ initialData }: { initialData: PortalData }) {
     {view === "finance" && <FinanceView data={data} onSupport={() => setModal("support")} />}
     {view === "profile" && <ProfileView key={c.id} data={data} refresh={refresh} notify={notify} />}
     {view === "trade" && <TradeView data={data} refresh={refresh} notify={notify} />}
-    <footer className="main-footer"><span><span className="footer-brand">ikeda</span>Desde 1981, crescendo com você.</span><span><ShieldCheck size={13} />Dados demonstrativos · ERP não conectado</span></footer>
+    <footer className="main-footer"><span><span className="footer-brand">ikeda</span>Desde 1981, crescendo com você.</span><span><ShieldCheck size={13} />Dados demonstrativos · ERP não conectado</span><Link href="/" className="text-button orange-text">Página inicial</Link></footer>
     <p className="main-footer-credit"><a href="https://wa.me/5518998133524" target="_blank" rel="noreferrer" aria-label="Falar com Murilo Mota no WhatsApp">Desenvolvido por Murilo Mota · 55 (18) 99813-3524</a></p>
     </main>{cartCount > 0 && <button className="mobile-cart-bar" onClick={() => { setHeaderPanel(null); setModal("cart"); }} aria-label={`Revisar pedido: ${cartCount} caixas ou fardos, total ${money(cartTotal)}`}><span className="mobile-cart-icon"><ShoppingCart size={20} /><i>{cartCount > 99 ? "99+" : cartCount}</i></span><span className="mobile-cart-copy"><strong>{cartCount} {cartCount === 1 ? "caixa ou fardo" : "caixas e fardos"}</strong><small>{money(cartTotal)}</small></span><span className="mobile-cart-cta">Revisar pedido<ArrowRight size={17} /></span></button>}</div>
 
