@@ -63,7 +63,7 @@ function Marca() {
   return (
     <span className="flex flex-col items-start leading-none" aria-label="Ikeda Distribuidora">
       <span className="text-[34px] font-extrabold italic tracking-[-3px] text-[#ed622d]">
-        ikeda<span className="align-super text-[10px] font-medium tracking-normal">®</span>
+        ikeda
       </span>
       <span className="mt-1 text-[8px] font-semibold tracking-[2.4px] text-neutral-500">
         D I S T R I B U I D O R A
@@ -114,7 +114,7 @@ export default function PublicHome() {
               </a>
             </div>
             <p className="mt-6 text-xs font-medium tracking-wide text-neutral-500">
-              Desde 1981 · Junqueirópolis/SP · Ao lado do seu negócio
+              Junqueirópolis · SP · Ao lado do seu negócio
             </p>
           </div>
           <img
@@ -200,7 +200,7 @@ export default function PublicHome() {
         <div className="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-3 px-5 py-6 text-xs text-neutral-500">
           <span className="flex items-center gap-3">
             <span className="text-lg font-extrabold italic tracking-[-1.5px] text-[#c0c2c5]">ikeda</span>
-            Desde 1981, crescendo com você. Demonstração pública — dados fictícios.
+            Junqueirópolis · SP. Demonstração pública — dados fictícios.
           </span>
           <span className="flex items-center gap-4">
             <Link href="/portal" className="font-semibold text-[#b35a28] hover:underline">

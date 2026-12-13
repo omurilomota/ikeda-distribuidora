@@ -2,7 +2,7 @@
 import { useEffect, useId, useRef, type ReactNode } from "react";
 import { X, PackageOpen, ArrowRight, LoaderCircle } from "lucide-react";
 
-export function Logo() { return <div className="brand" aria-label="Ikeda Distribuidora"><span className="brand-name">ikeda<span className="brand-dot">®</span></span><span className="brand-caption">D I S T R I B U I D O R A</span></div>; }
+export function Logo() { return <div className="brand" aria-label="Ikeda Distribuidora"><span className="brand-name">ikeda</span><span className="brand-caption">D I S T R I B U I D O R A</span></div>; }
 export function Modal({ title, children, onClose, side = false, wide = false }: { title: string; children: ReactNode; onClose: () => void; side?: boolean; wide?: boolean }) {
   const ref = useRef<HTMLDivElement>(null); const id = useId();
   useEffect(() => {
